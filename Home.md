@@ -1,0 +1,1 @@
+The 3D printing industry has been rapidly expanding the past years. What potential lies in it? What hurdles will it need to overcome? Why is it a disruptive techonlogy. In these pages, we will give you a report on what 3D printing is, what we've done with is so far, and a brief preview of its future!
